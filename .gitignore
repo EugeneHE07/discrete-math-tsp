@@ -1,11 +1,12 @@
-# Python
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+
+# Python / OS / Editor
 __pycache__/
 *.py[cod]
-*$py.class
-.venv/
-venv/
-
-# OS / Editor
 .DS_Store
 Thumbs.db
 .vscode/
